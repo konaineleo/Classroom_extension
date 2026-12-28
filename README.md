@@ -41,10 +41,6 @@ Pushing a version tag makes GitHub Actions build the zip and attach it to a rele
 - **Scanner:** open DevTools on the Classroom tab; its logs are in that tab's console.
 - After editing, run `npm run build` (or `npm run build -- --watch`) and click the reload icon on the extension's card. Installed copies do not update by themselves; download the new zip or reload the unpacked folder.
 
-## Contact
 
-Want to contribute or reach out? Get in touch:
-
-muqeethshaikabdul@gmail.com, 9014249493
 
 MIT licence. Not affiliated with or endorsed by Google. Website set in [JetBrains Mono](https://www.jetbrains.com/lp/mono/) (SIL OFL).
